@@ -1,5 +1,9 @@
 # Kratos Project Template
 
+## 项目描述
+
+本项目使用go-kratos框架制作了一个简单的todo list的后端接口。
+
 ## Install Kratos
 ```
 go install github.com/go-kratos/kratos/cmd/kratos/v2@latest
