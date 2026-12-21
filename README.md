@@ -1,5 +1,7 @@
 # Kratos Project Template
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 ## 项目描述
 
 本项目使用go-kratos框架制作了一个简单的todo list的后端接口。
